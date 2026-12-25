@@ -1,0 +1,13 @@
+username,name,city,phone,food,water,shelter,clothing,search_and_rescue,medical_help,medical_products
+umeed,Umeed Relief (Demo),Karachi,021-0000001,400,500,60,150,0,0,0
+sahara,Sahara Foundation (Demo),Hyderabad,022-0000002,300,300,120,0,0,40,60
+indus,Indus Rescue Force (Demo),Sukkur,071-0000003,0,100,0,0,200,50,0
+shifa,Shifa Medical Aid (Demo),Larkana,074-0000004,0,0,0,0,0,150,300
+mehran,Mehran Welfare (Demo),Dadu,025-0000005,250,200,80,100,30,0,0
+bolan,Bolan Relief (Demo),Quetta,081-0000006,200,150,150,300,40,0,50
+punjab,Punjnad Aid (Demo),Multan,061-0000007,500,400,100,200,0,60,80
+ravi,Ravi Response (Demo),Lahore,042-0000008,600,600,200,250,50,100,150
+margalla,Margalla Rescue (Demo),Islamabad,051-0000009,0,100,90,120,150,80,0
+khyber,Khyber Care (Demo),Peshawar,091-0000010,350,300,130,200,60,70,90
+swat,Swat Valley Relief (Demo),Swat,0946-000011,150,150,70,180,80,0,30
+neelum,Neelum Helpers (Demo),Muzaffarabad,05822-00012,120,120,100,160,90,40,40
